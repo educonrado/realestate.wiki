@@ -1,1 +1,1 @@
-<br><div align="center">&copy; 2024 - Proyecto de Gestión Financiera Inmobiliaria. 🏡<br>Desarrollado por edu.</div>
+<div align="center">&copy; 2024 - Proyecto de Gestión Financiera Inmobiliaria. 🏡<br>Desarrollado por edu.</div>
